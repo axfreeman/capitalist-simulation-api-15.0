@@ -1,0 +1,19 @@
+{
+    "black-formatter.interpreter": [
+        "C:\\Python315\\python.exe"
+    ],
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    // Fixes Pylance throwing ghost red lines over valid code/imports
+    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportUnusedImport": "information",
+        "reportUnusedVariable": "information",
+        "reportGeneralTypeIssues": "none"
+    }
+}

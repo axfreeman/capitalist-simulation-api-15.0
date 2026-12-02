@@ -12,18 +12,20 @@ from routers import (
     socialClass,
     stocks,
     trace,
-    templates
+    templates,
 )
 
-app=FastAPI()
+app = FastAPI()
 
 users = []
 
 Base.metadata.create_all(bind=engine)
 
+
 @app.get("/")
 def reroute():
-    return RedirectResponse(url="/docs", status_code=303) 
+    return RedirectResponse(url="/docs", status_code=303)
+
 
 app.include_router(actions.router)
 app.include_router(admin.router)
@@ -37,5 +39,3 @@ app.include_router(templates.router)
 app.include_router(trace.router)
 
 # app.include_router(tests.router)
-
-
