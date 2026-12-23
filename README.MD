@@ -1,5 +1,5 @@
 > **Moved to v16.0:** This repository is archived and no longer maintained.
-> Active development has moved to **[<new-repo-name>](https://github.com/axfreeman/<new-repo-name>)**.
+> Active development has moved to https://github.com/axfreeman/capitalism-simulation-api-16.0.
 
 # Simulation-api, version 15.0
 
