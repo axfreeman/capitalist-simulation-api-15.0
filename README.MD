@@ -1,3 +1,6 @@
+> **Moved to v16.0:** This repository is archived and no longer maintained.
+> Active development has moved to **[<new-repo-name>](https://github.com/axfreeman/<new-repo-name>)**.
+
 # Simulation-api, version 15.0
 
 This supersedes all earlier versions, some of which are still public for reference but are no longer maintained. 
